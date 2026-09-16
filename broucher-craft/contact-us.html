@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contact Us — BrochureCraft</title>
+    <title>Contact Us — Brochure Maker</title>
     <meta
       name="description"
-      content="Get in touch about BrochureCraft, the Android brochure & menu design app by Tek Particle — support, feedback, and feature requests."
+      content="Get in touch about Brochure Maker, the Android brochure &amp; menu design app by Tek Particle — support, feedback, and feature requests."
     />
      <link rel="icon" type="image/png" href="assets/logo-icon.png" />
 
@@ -32,7 +32,7 @@
         <div class="row justify-content-center mb-2">
           <div class="col-lg-10 text-center reveal">
             <h1 class="mb-0">Contact Us</h1>
-            <p class="text-slate mb-0">BrochureCraft — Android App</p>
+            <p class="text-slate mb-0">Brochure Maker — Android App</p>
           </div>
         </div>
         <div class="row g-4">
@@ -56,7 +56,7 @@
               <div class="icon-box icon-box-secondary mx-auto mb-3">
                 <i class="bi bi-phone"></i>
               </div>
-              <h3 class="card-title">About BrochureCraft</h3>
+              <h3 class="card-title">About Brochure Maker</h3>
               <p class="mb-0">
                 A local-first Android app for designing<br />restaurant &amp;
                 business brochures and menus.
@@ -102,7 +102,7 @@
               <input
                 type="hidden"
                 name="_subject"
-                value="BrochureCraft Support Request"
+                value="Brochure Maker Support Request"
               />
               <input type="hidden" name="_replyto" value="" />
               <input type="hidden" name="_captcha" value="false" />
@@ -152,7 +152,8 @@
                     <option>Feature Request</option>
                     <option>Premium / PRO Unlock</option>
                     <option>Export / Sharing Issue</option>
-                    <option>Delete Account</option>
+                    <option>Delete My Data</option>
+                    <option>Privacy / Data Inquiry</option>
                     <option>Something else</option>
                   </select>
                   <div class="invalid-feedback">Please select a topic.</div>
@@ -226,7 +227,7 @@
                     data-bs-toggle="collapse"
                     data-bs-target="#cfaq1"
                   >
-                    Does BrochureCraft require an internet connection?
+                    Does Brochure Maker require an internet connection?
                   </button>
                 </h2>
                 <div
@@ -235,9 +236,7 @@
                   data-bs-parent="#contactFaq"
                 >
                   <div class="accordion-body">
-                    Yes, BroucherCraft requires an internet connection to
-                    function as there are resources that are fetched from the
-                    server for templates and other features.
+                    No. Brochure Maker is designed as a <strong>local-first, offline</strong> app. All your designs, templates, brand kit data, and exports are created and stored entirely on your device. The App declares the <code>INTERNET</code> permission only because Android's WebView component (used internally to render HTML-based templates) technically requires it — but <strong>no user data is ever sent over the network</strong>.
                   </div>
                 </div>
               </div>
@@ -260,7 +259,7 @@
                   <div class="accordion-body">
                     All designs, templates, and brand kit data are stored
                     locally on your device via Room/SQLite. Nothing is uploaded
-                    to a server.
+                    to a server. Your preferences (business name, type, PRO status) are saved via DataStore Preferences, also on-device.
                   </div>
                 </div>
               </div>
@@ -282,7 +281,55 @@
                 >
                   <div class="accordion-body">
                     The Premium Upgrade screen lets you toggle a local PRO flag
-                    to unlock PRO-gated templates and features on your device.
+                    to unlock PRO-gated templates and features on your device. The current version does not process real payments — a future update may introduce Google Play Billing for premium subscriptions.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#cfaq4"
+                  >
+                    How do I delete my data?
+                  </button>
+                </h2>
+                <div
+                  id="cfaq4"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#contactFaq"
+                >
+                  <div class="accordion-body">
+                    Since all data is stored locally on your device, you have full control:
+                    <ul class="mb-0 mt-2">
+                      <li><strong>Delete individual designs:</strong> Tap and delete them within the App's design gallery.</li>
+                      <li><strong>Clear all App data:</strong> Go to <em>Android Settings → Apps → Brochure Maker → Storage → Clear Data</em>.</li>
+                      <li><strong>Uninstall:</strong> Uninstalling the App permanently removes all data.</li>
+                    </ul>
+                    Brochure Maker does not create user accounts, so there is no server-side account or data to delete. If you need further assistance, select "Delete My Data" in the contact form above.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#cfaq5"
+                  >
+                    Does Brochure Maker collect any personal data?
+                  </button>
+                </h2>
+                <div
+                  id="cfaq5"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#contactFaq"
+                >
+                  <div class="accordion-body">
+                    <strong>No.</strong> Brochure Maker does not collect, transmit, or store any personal data on our servers. The App does not use any analytics, advertising, or crash-reporting SDKs. Everything stays on your device. For full details, please read our <a href="privacy-policy.html" class="text-primary-custom fw-semibold">Privacy Policy</a>.
                   </div>
                 </div>
               </div>
@@ -296,3 +343,4 @@
     <script src="../js/main.js"></script>
   </body>
 </html>
+
