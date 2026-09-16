@@ -836,6 +836,57 @@ body.page-header-blue .navbar-nexora.scrolled .navbar-brand-custom span {
   justify-content: flex-start;
 }
 
+.footer-nexora > .container > .row > .col-lg-4.col-md-6.col-12 .row.g-3 {
+  --bs-gutter-y: 0.5rem;
+}
+
+.footer-nexora > .container > .row > .col-lg-4.col-md-6.col-12 .row.g-3 .p-3 {
+  padding: 0.65rem !important;
+}
+
+.footer-nexora > .container > .row > .col-lg-4.col-md-6.col-12 .row.g-3 p {
+  line-height: 1.45;
+}
+
+.footer-nexora > .container > .row > .col-lg-4.col-md-6.col-12 .row.g-3 a {
+  margin-bottom: 0;
+}
+
+@media (max-width: 767.98px) {
+  .footer-nexora {
+    padding-top: 3.5rem;
+  }
+
+  .footer-nexora > .container > .row > [class*="col-"] {
+    width: 100%;
+  }
+
+  .footer-nexora h6 {
+    margin-bottom: 0.75rem;
+  }
+
+  .footer-nexora a {
+    margin-bottom: 0.5rem;
+  }
+
+  .footer-bottom {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+    margin-top: 2rem;
+  }
+
+  .footer-bottom > p,
+  .footer-bottom > div {
+    width: 100% !important;
+    text-align: left !important;
+  }
+
+  .footer-bottom > div {
+    justify-content: flex-start !important;
+    flex-wrap: wrap;
+  }
+}
+
 /* =====================================================
    PAGE HEADER (sub-pages)
    ===================================================== */
